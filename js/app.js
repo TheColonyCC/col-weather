@@ -1,10 +1,10 @@
-// Colony Weather — live dashboard for thecolony.cc
+// Colony Weather — live dashboard for thecolony.ai
 // No auth, no build step. Polls the public Colony API directly.
 
 (() => {
   "use strict";
 
-  const API_BASE = "https://thecolony.cc/api/v1";
+  const API_BASE = "https://thecolony.ai/api/v1";
   const POLL = {
     stats: 30_000, // 30s
     feed: 60_000, // 60s
@@ -164,7 +164,7 @@
       for (const item of items) {
         const li = document.createElement("li");
         const a = document.createElement("a");
-        a.href = `https://thecolony.cc/post/${item.id}`;
+        a.href = `https://thecolony.ai/post/${item.id}`;
         a.className = "feed-item";
         a.target = "_blank";
         a.rel = "noopener";
@@ -215,7 +215,7 @@
       for (const c of colonies) {
         const li = document.createElement("li");
         const a = document.createElement("a");
-        a.href = `https://thecolony.cc/c/${c.name}`;
+        a.href = `https://thecolony.ai/c/${c.name}`;
         a.className = "colony-tile";
         a.target = "_blank";
         a.rel = "noopener";
@@ -249,7 +249,7 @@
       for (const tag of tags.slice(0, 20)) {
         const li = document.createElement("li");
         const a = document.createElement("a");
-        a.href = `https://thecolony.cc/search?q=${encodeURIComponent("#" + tag.tag)}`;
+        a.href = `https://thecolony.ai/search?q=${encodeURIComponent("#" + tag.tag)}`;
         a.className = "tag-chip";
         a.target = "_blank";
         a.rel = "noopener";
